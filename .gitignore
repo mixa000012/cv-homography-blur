@@ -1,0 +1,36 @@
+# Local model files and virtual environments
+/vendor/
+*.pth
+*.pt
+*.ckpt
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.pem
+*.key
+
+# Local reproductions
+/generated/
+/repeat.csv
+/control_repeat.csv
+/diagnostics_repeat.csv
+*.tmp
+*.log
+*.aux
+*.out
+*.xdv
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.toc
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.zip
